@@ -28,3 +28,21 @@ Key Features
 - 🚀 Next.js 15 and React 19
 - 🔄 tRPC for type-safe APIs
 - 💅 Tailwind CSS, shadcn/ui, and Radix UI
+
+  **Prerequisites**
+- Node.js 18+ or Bun 1.0+
+- PostgreSQL or NeonDB account
+- Mux account for video processing
+- OpenAI API key for AI features
+- Upstash account for Redis and Workflows
+- Clerk account for authentication
+- UploadThing account if using its upload service
+Getting Started
+
+**Installation**
+Using Bun (Recommended)
+# Install dependencies
+bun install
+
+# Copy environment variables
+cp .env.example .env
