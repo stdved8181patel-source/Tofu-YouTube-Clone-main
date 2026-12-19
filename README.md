@@ -8,3 +8,23 @@ This project was completed under the guidance of Dr. Anjum Y. Mansuri, Assistant
 GitHub: @anjum-mansuri
 
 UDP-1 250120509
+
+Key Features
+- 🎥 Advanced video player with quality controls
+- 🎬 Video processing with Mux
+- 📝 Automatic video transcription
+- 🖼️ Smart thumbnail generation
+- 🤖 AI-powered title and description generation
+- 📊 Creator Studio with metrics
+- 🗂️ Custom playlist management
+- 📱 Responsive design across devices
+- 🔄 Multiple content feeds
+- 💬 Interactive comment system
+- 👍 Like and subscription system
+- 🎯 Watch history tracking
+- 🔐 User authentication with Clerk
+- 📦 Module-based project structure
+- 🗄️ PostgreSQL database with Drizzle ORM
+- 🚀 Next.js 15 and React 19
+- 🔄 tRPC for type-safe APIs
+- 💅 Tailwind CSS, shadcn/ui, and Radix UI
